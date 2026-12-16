@@ -1,0 +1,4 @@
+python-chess>=1.999
+PyQt5>=5.15.2,<6
+openai>=1
+anthropic>=0.25
